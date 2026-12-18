@@ -1,4 +1,4 @@
-# Aiden Hickman's GitHub
+# Aiden Hickman
 
 - Freshman Computer Science major at California Baptist University (CBU).
 - On the software team of [CBU1 Robotics](https://www.instagram.com/cbu_robotics/).
